@@ -19,5 +19,7 @@ Using python we will learn how to:
 Main aim of this repository is to learn, whether it is you or me. So keep updating me if you find any issues or you have
 any feedback. I would love to receive updates from your side.
 
+***
 > You can follow us on:
 > facebook : https://www.facebook.com/codemakerz
+> If you like it, Mark it as a star and feel free to share it to your friend.
